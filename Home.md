@@ -1,0 +1,1 @@
+Welcome to the Futurological_Congress_of_Technomancers wiki!
